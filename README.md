@@ -2,8 +2,6 @@
 
 A Java Spring Boot and MySQL web application for organizing residential construction projects. It includes a dashboard, project management, task assignment, expense tracking and project document uploads.
 
-> This is a learning/portfolio project. The current version is intended for local development and demonstration. It does not include production authentication or role-based access control yet. Do not expose it to the public internet with real client data.
-
 ## Features
 
 - Dashboard with project, task and budget summaries
